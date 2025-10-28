@@ -13,16 +13,6 @@ Kubernetes manifests, Terraform skeleton, CI pipeline, tests, and thorough docum
 
 ---
 
-## Quickstart
-
-```bash
-make setup          # venv + dependencies + pre-commit
-make demo_data      # copy a few sample images & docs
-make train_cv       # (optional) placeholder training; rule-based runs by default
-make serve          # starts unified API at http://localhost:8000
-make rag            # indexes docs and enables /nlp/ask
-make monitor        # generates Evidently drift/quality report
-```
 
 ### Endpoints
 
