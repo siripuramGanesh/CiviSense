@@ -1,0 +1,3 @@
+embedder: all-MiniLM-L6-v2
+chunk_chars: 800
+k: 4

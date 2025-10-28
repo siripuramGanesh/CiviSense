@@ -1,0 +1,5 @@
+[project]
+name = "civisense"
+version = "0.1.0"
+description = "Production-grade AI platform for civil infrastructure (CV + NLP RAG)"
+requires-python = ">=3.10"
